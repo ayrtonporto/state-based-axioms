@@ -10,6 +10,10 @@
 
 ---
 
+![Rule of Law: one spell crossing a formal gate while the others wait](assets/images/rule-of-law.png)
+
+*Rule of Law — original concept art created for State-Based Axioms.*
+
 *Magic: The Gathering* has more than three thousand interconnected rules. They
 define turn structure, actions, objects, effects, combat, triggered abilities,
 state-based actions, and the many exceptions that make the game work.
@@ -40,6 +44,10 @@ versioned map of the Comprehensive Rules:
 This distinction matters: a rule can depend on another rule without ever
 citing it. The graphs are not the finished formalization; they are the map that
 helps us build the right one.
+
+![Rules Lawyer holding an impossible battlefield in place](assets/images/rules-lawyer.png)
+
+*Rules Lawyer — what happens when state-based actions are suspended.*
 
 ## Architecture
 
@@ -90,6 +98,7 @@ formalization has not started yet.
 
 ```text
 state-based-axioms/
+├── assets/         original artwork used by the project
 ├── graphs/         factual graph snapshots from the fixed rules edition
 ├── schema/         edge-type vocabulary and validation contracts
 ├── metadata/       snapshot hashes and measured counts
