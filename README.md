@@ -10,14 +10,10 @@
 
 ---
 
-<p align="center">
-  <img src="assets/images/rules-lawyer-card.webp" alt="Rules Lawyer card" width="42%">
-  &nbsp;&nbsp;
-  <img src="assets/images/rule-of-law-card.webp" alt="Rule of Law card" width="42%">
-</p>
+![Rules Lawyer printing formally verified rules in Lean 4](assets/images/rules-lawyer-lean4.png)
 
 <p align="center">
-  <sub><em>Rules Lawyer</em> suspends state-based actions; <em>Rule of Law</em> limits each player to one spell per turn.</sub>
+  <sub><em>Rules Lawyer</em>, reimagined as a Lean 4 proof printer.</sub>
 </p>
 
 *Magic: The Gathering* has more than three thousand interconnected rules. They
