@@ -13,5 +13,10 @@ The published graph artifacts contain rule identifiers, source locators,
 document structure, and explicitly detected relationships. They must not be
 interpreted as an official rules product or as a semantic model of the game.
 
+The README reproduces the cards *Rules Lawyer* and *Rule of Law* for commentary
+and identification. Card images, frames, symbols, names, and artwork are the
+property of their respective rights holders. *Rules Lawyer* artwork is by
+Dmitry Burmak; *Rule of Law* artwork is by Scott M. Fischer.
+
 No software license has been selected as of this snapshot. All rights are
 reserved.
