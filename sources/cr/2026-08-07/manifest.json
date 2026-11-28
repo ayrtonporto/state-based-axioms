@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "edition_id": "mtg-cr-2026-08-07",
+  "document_title": "Magic: The Gathering Comprehensive Rules",
+  "effective_date": "2026-08-07",
+  "retrieved_at": "2026-09-11T04:43:24.2399874Z",
+  "publisher": "Wizards of the Coast LLC",
+  "landing_page": "https://magic.wizards.com/en/rules",
+  "canonical_extraction_source": "txt",
+  "artifacts": [
+    {
+      "id": "official-txt",
+      "role": "extraction-primary",
+      "format": "txt",
+      "source_url": "https://media.wizards.com/2026/downloads/MagicCompRules%2020260819.txt",
+      "local_path": "sources/cr/2026-08-07/MagicCompRules-2026-08-07.txt",
+      "bytes": 977822,
+      "sha256": "4381AD1B39AB2C05F7D03633A20F711ED37277074D3266DCBA5F38CBB527423F"
+    },
+    {
+      "id": "official-pdf",
+      "role": "verification-witness",
+      "format": "pdf",
+      "source_url": "https://media.wizards.com/2026/downloads/MagicCompRules%2020260807.pdf",
+      "local_path": "sources/cr/2026-08-07/MagicCompRules-2026-08-07.pdf",
+      "bytes": 2524708,
+      "sha256": "9E2268A0ED58F229C5B974A3AE7986C5F91A5A052C4AF1A9E672906A427C044C"
+    }
+  ],
+  "normalized_text": {
+    "derived_from": "official-txt",
+    "normalization": "UTF-8 without BOM; CRLF/CR to LF; content otherwise unchanged",
+    "bytes": 968422,
+    "sha256": "047F8944FC1C1D18D9C2A3DAA28BAC99531E95B9133C066A6CFB05718775B85A"
+  },
+  "status": "fixed",
+  "notes": [
+    "The official TXT URL contains 20260819, but the document content states that the rules are effective as of August 7, 2026.",
+    "Edition identity is derived from the effective date inside the document and the recorded content hashes, not from remote filenames."
+  ]
+}

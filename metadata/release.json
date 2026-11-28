@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "snapshot": "hito-1-2026-11-28",
+  "project": "State-Based Axioms",
+  "edition": "mtg-cr-2026-08-07",
+  "source_text_included": false,
+  "status": {
+    "index": "candidate",
+    "factual_graphs": "published",
+    "term_usage_graph": "blocked",
+    "semantic_dependency_graph": "not-started",
+    "lean_formalization": "not-started"
+  },
+  "counts": {
+    "nodes": 3318,
+    "hierarchy_edges": 3309,
+    "citation_edges": 1328,
+    "distinct_citation_pairs": 1326,
+    "exception_edges": 35,
+    "glossary_reference_edges": 815,
+    "private_focused_tests_passed": 132
+  },
+  "files": {
+    "graphs/citations.json": "9E1576AFC1F4327A96790BFD5553F3C630760000A5092DF65660EDD250447C39",
+    "graphs/exceptions.json": "DA2292CAE1E34CC75A09329AC5D654EC53EC623C48B1678209A333821C8BAE14",
+    "graphs/glossary-refs.json": "119B7369910BA18FAB76FF398EFC194D0E89DE6B0A5093B5BF7C1201346D1CA9",
+    "graphs/hierarchy.json": "5789A7C426CB7997D0E25EDF03DA09163FA25873A5BF2EAC605CDC38B433B77B",
+    "schema/edge-types.json": "ED909B635F03C8531B75EB89233E827DCD15C814EA7707DD54F9F74C7B1005B0",
+    "sources/cr/2026-08-07/manifest.json": "75EA8BA18C1527299A55BA8942A9EE919CC259F0B4B1BDA553EFA73019761558"
+  }
+}

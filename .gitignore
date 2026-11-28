@@ -1,0 +1,15 @@
+# Official source artifacts are downloaded at runtime and never committed.
+sources/cr/**/*.txt
+sources/cr/**/*.pdf
+
+# Text-bearing derived artifacts.
+index/
+logs/
+
+# Scratch and local tooling.
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

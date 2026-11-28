@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "description": "The single edge-type vocabulary for State-Based Axioms. File boundaries and provenance—not spelling—separate textual facts from reviewed judgments.",
+  "types": {
+    "textual-reference": {
+      "meaning": "The source explicitly names the target by rule number.",
+      "is_textual_fact": true,
+      "provenance": "official-text",
+      "verification": "Source line and column plus a deterministic detection id.",
+      "public_files": ["graphs/citations.json", "graphs/glossary-refs.json"]
+    },
+    "textual-exception": {
+      "meaning": "The source explicitly declares an exception to the target.",
+      "is_textual_fact": true,
+      "provenance": "official-text",
+      "verification": "Source line and column plus a deterministic detection id.",
+      "public_files": ["graphs/exceptions.json"]
+    },
+    "structural-containment": {
+      "meaning": "The source node structurally contains the target node.",
+      "is_textual_fact": true,
+      "provenance": "deterministic-derivation",
+      "verification": "Numbering and the candidate index parent relation.",
+      "public_files": ["graphs/hierarchy.json"]
+    },
+    "term-usage": {
+      "meaning": "A rule uses a reviewed glossary term associated with another rule.",
+      "is_textual_fact": true,
+      "provenance": "deterministic-derivation",
+      "verification": "Rule locator, normalized term, and signed vocabulary evidence.",
+      "public_files": ["graphs/term-candidates.json"],
+      "status": "not-published"
+    },
+    "semantic-requires": {
+      "meaning": "The source rule cannot be understood or formalized without the target rule.",
+      "is_textual_fact": false,
+      "provenance": "reviewed-analysis",
+      "verification": "A written rationale and independent review id.",
+      "public_files": ["dependencies/*.json"],
+      "status": "not-started"
+    },
+    "implementation-import": {
+      "meaning": "The formal implementation of the source imports the target.",
+      "is_textual_fact": false,
+      "provenance": "reviewed-analysis",
+      "verification": "Actual implementation imports plus review metadata.",
+      "public_files": ["dependencies/*.json"],
+      "status": "not-started"
+    },
+    "revalidation-affects": {
+      "meaning": "A change in the target requires revalidation of the source.",
+      "is_textual_fact": false,
+      "provenance": "reviewed-analysis",
+      "verification": "A written rationale and independent review id.",
+      "public_files": ["dependencies/*.json"],
+      "status": "not-started"
+    }
+  },
+  "hard_rule": "Sharing one vocabulary never authorizes mixing files or deriving a reviewed judgment from a textual fact."
+}
